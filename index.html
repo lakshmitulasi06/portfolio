@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<<<<<<< HEAD
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
@@ -871,5 +872,513 @@
 
   <!-- Separate JavaScript -->
   <script src="script.js" defer></script>
+=======
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arepalli Lakshmi Tulasi | Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        :root {
+            --bg-color: #050810;
+            --accent-cyan: #00f2fe;
+            --accent-purple: #8e2de2;
+            --text-main: #f0f4f8;
+            --text-muted: #94a3b8;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(142, 45, 226, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(0, 242, 254, 0.15) 0%, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .glass-panel {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 1.5rem;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, var(--accent-cyan), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn-glow {
+            position: relative;
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--accent-cyan);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            z-index: 1;
+        }
+
+        .btn-glow::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+            transition: all 0.4s ease;
+            z-index: -1;
+        }
+
+        .btn-glow:hover::before {
+            width: 100%;
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+            border-color: transparent;
+            transform: translateY(-2px);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .floating-shape {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .project-card {
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 242, 254, 0.15), 0 0 20px rgba(142, 45, 226, 0.1);
+            border-color: rgba(0, 242, 254, 0.3);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-color);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, var(--accent-cyan), var(--accent-purple));
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="glass-panel mx-auto max-w-6xl mt-4 px-6 py-4 flex justify-between items-center rounded-full">
+            <a href="#" class="font-display font-bold text-xl tracking-wider text-white">ALT<span class="text-gradient">.</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+                <a href="#home" class="hover:text-cyan-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+            </div>
+            <a href="#contact" class="hidden md:inline-flex btn-glow px-5 py-2 rounded-full text-sm font-semibold tracking-wide cursor-pointer">
+                Contact Me
+            </a>
+            <button class="md:hidden text-2xl text-gray-300 focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center relative pt-20 overflow-hidden px-6">
+        <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-purple-600/20 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-600/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-6 text-left reveal">
+                <p class="text-cyan-400 font-medium tracking-widest uppercase text-sm">Welcome to my portfolio</p>
+                <h1 class="text-5xl md:text-7xl font-bold font-display leading-tight">
+                    Hi, I'm <br>
+                    <span class="text-gradient">Lakshmi Tulasi</span>
+                </h1>
+                <div class="text-xl md:text-2xl font-light text-gray-300 h-10 flex items-center">
+                    <span id="typewriter" class="font-display font-semibold text-white border-r-2 border-cyan-400 pr-1"></span>
+                </div>
+                <p class="text-gray-400 max-w-lg leading-relaxed text-lg">
+                    Passionate about crafting robust AI solutions and scalable full-stack applications. Dedicated to driving innovation through code.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="AREPALLILAKSHMITULASIRESUME.pdf" target="_blank" class="btn-glow px-8 py-3 rounded-full font-semibold text-sm uppercase tracking-wider flex items-center gap-2">
+                        <i class="fa-solid fa-download"></i> Resume
+                    </a>
+                    <a href="#contact" class="glass-panel px-8 py-3 rounded-full hover:bg-white/10 transition font-semibold text-sm uppercase tracking-wider text-white">Contact Me</a>
+                </div>
+                <div class="flex gap-6 pt-4">
+                    <a href="https://github.com/lakshmitulasi06" target="_blank" class="text-gray-400 hover:text-cyan-400 transition text-2xl"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/841a8a2bb" target="_blank" class="text-gray-400 hover:text-cyan-400 transition text-2xl"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:arepallilakshmi26@gmail.com" class="text-gray-400 hover:text-cyan-400 transition text-2xl"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="hidden lg:flex justify-center items-center relative reveal delay-200">
+                <div class="relative w-80 h-80 floating-shape">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-cyan-500 to-purple-600 rounded-full opacity-20 blur-2xl"></div>
+                    <img src="https://placehold.co/400x400/0b0f19/00f2fe?text=ALT" alt="Profile Abstract" class="w-full h-full object-cover rounded-full border-2 border-cyan-500/30 p-2 shadow-[0_0_50px_rgba(0,242,254,0.3)]">
+                    
+                    <div class="absolute top-10 -left-6 glass-panel p-3 rounded-xl animate-bounce" style="animation-duration: 3s;">
+                        <i class="fa-brands fa-react text-2xl text-cyan-400"></i>
+                    </div>
+                    <div class="absolute bottom-10 -right-6 glass-panel p-3 rounded-xl animate-bounce" style="animation-duration: 4s;">
+                        <i class="fa-solid fa-brain text-2xl text-purple-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 relative bg-black/20">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">About <span class="text-gradient">Me</span></h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-cyan-500 to-purple-600 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="glass-panel p-8 md:p-12 reveal">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-display font-semibold text-white">Bridging <span class="text-cyan-400">AI</span> & Full-Stack Development.</h3>
+                        <p class="text-gray-400 leading-relaxed text-lg">
+                            I am an AI and Data Science student at Shri Vishnu Engineering College for Women with a passion for integrating advanced artificial intelligence concepts into scalable web applications.
+                        </p>
+                        <p class="text-gray-400 leading-relaxed text-lg">
+                            My expertise spans the complete MERN stack and Prompt Engineering, enabling me to engineer intelligent, user-centric dashboards and secure communication systems. I am highly motivated to leverage technology to solve real-world problems.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glass-panel p-6 text-center rounded-2xl hover:border-cyan-500/50 transition">
+                            <h4 class="text-4xl font-display font-bold text-cyan-400 mb-2">8.75</h4>
+                            <p class="text-sm text-gray-400 uppercase tracking-wide">CGPA</p>
+                        </div>
+                        <div class="glass-panel p-6 text-center rounded-2xl hover:border-purple-500/50 transition">
+                            <h4 class="text-4xl font-display font-bold text-purple-400 mb-2">4+</h4>
+                            <p class="text-sm text-gray-400 uppercase tracking-wide">Certifications</p>
+                        </div>
+                        <div class="glass-panel p-6 text-center rounded-2xl hover:border-cyan-500/50 transition col-span-2">
+                            <h4 class="text-2xl font-display font-bold text-gradient mb-2">AI & Data Science</h4>
+                            <p class="text-sm text-gray-400 uppercase tracking-wide">Core Expertise Focus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-6 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">Technical <span class="text-gradient">Skills</span></h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-cyan-500 to-purple-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+                <!-- Data Analytics & Visualization -->
+                <div class="glass-panel p-8 rounded-2xl flex flex-col justify-between hover:border-cyan-400 transition">
+                    <div>
+                        <div class="text-cyan-400 text-3xl mb-4"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3 class="text-xl font-display font-bold text-white mb-4">Data Analytics & Tools</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Advanced Excel</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Tableau</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages & Core Concepts -->
+                <div class="glass-panel p-8 rounded-2xl flex flex-col justify-between hover:border-purple-400 transition">
+                    <div>
+                        <div class="text-purple-400 text-3xl mb-4"><i class="fa-solid fa-brain"></i></div>
+                        <h3 class="text-xl font-display font-bold text-white mb-4">Languages & Concepts</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Python</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">JavaScript</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">HTML</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">CSS</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Generative AI</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Data Science</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Prompt Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks, Databases & Tech -->
+                <div class="glass-panel p-8 rounded-2xl flex flex-col justify-between hover:border-cyan-400 transition">
+                    <div>
+                        <div class="text-cyan-400 text-3xl mb-4"><i class="fa-solid fa-code"></i></div>
+                        <h3 class="text-xl font-display font-bold text-white mb-4">Frameworks, DB & Tools</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">React.js</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Express.js</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Angular</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Node.js</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">MongoDB</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">SQL</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Git</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">GitHub</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">RESTful APIs</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">Socket.io</span>
+                            <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 relative bg-black/20">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">Featured <span class="text-gradient">Projects</span></h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-cyan-500 to-purple-600 mx-auto rounded-full"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto text-lg">Real-world applications showcasing my full-stack architecture and AI engineering capabilities.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="glass-panel project-card rounded-2xl overflow-hidden flex flex-col reveal">
+                    <div class="p-8 flex-1 flex flex-col relative">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <i class="fa-solid fa-server text-8xl text-cyan-500"></i>
+                        </div>
+                        <h3 class="text-2xl font-display font-bold text-white mb-3 z-10">AcademiaStream: Campus ERP Hub</h3>
+                        <p class="text-gray-400 text-sm mb-6 flex-1 z-10 leading-relaxed">
+                            Developed a full-stack MERN dashboard for centralized management of attendance, results, and fee structures. Engineered a privacy-centric WhatsApp integration allowing secure student-management messaging, improving access for over 500+ users.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 z-10">
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">MongoDB</span>
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Express.js</span>
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">React</span>
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Node.js</span>
+                        </div>
+                        <div class="flex gap-4 z-10">
+                            <a href="https://github.com/lakshmitulasi06" target="_blank" class="text-gray-400 hover:text-white font-medium text-sm flex items-center gap-2"><i class="fa-brands fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-panel project-card rounded-2xl overflow-hidden flex flex-col reveal delay-100">
+                    <div class="p-8 flex-1 flex flex-col relative">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <i class="fa-solid fa-robot text-8xl text-purple-500"></i>
+                        </div>
+                        <h3 class="text-2xl font-display font-bold text-white mb-3 z-10">AI InterviewGPT</h3>
+                        <p class="text-gray-400 text-sm mb-6 flex-1 z-10 leading-relaxed">
+                            Developed a responsive generative AI interview preparation platform enabling users to conduct voice or chat-based mock interviews using OpenAI API. Tailored to uploaded resumes and target roles with an automated feedback engine.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 z-10">
+                            <span class="text-xs px-2 py-1 rounded bg-purple-500/10 text-purple-300 border border-purple-500/20">Python</span>
+                            <span class="text-xs px-2 py-1 rounded bg-purple-500/10 text-purple-300 border border-purple-500/20">OpenAI API</span>
+                            <span class="text-xs px-2 py-1 rounded bg-purple-500/10 text-purple-300 border border-purple-500/20">Generative AI</span>
+                        </div>
+                        <div class="flex gap-4 z-10">
+                            <a href="https://github.com/lakshmitulasi06" target="_blank" class="text-gray-400 hover:text-white font-medium text-sm flex items-center gap-2"><i class="fa-brands fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-panel project-card rounded-2xl overflow-hidden flex flex-col reveal">
+                    <div class="p-8 flex-1 flex flex-col relative">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <i class="fa-solid fa-users-viewfinder text-8xl text-cyan-500"></i>
+                        </div>
+                        <h3 class="text-2xl font-display font-bold text-white mb-3 z-10">Connect-Learn-Manage</h3>
+                        <p class="text-gray-400 text-sm mb-6 flex-1 z-10 leading-relaxed">
+                            A comprehensive platform designed for students to seamlessly connect with peers, access learning materials, and manage educational resources efficiently all within a unified interface.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 z-10">
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Full-Stack</span>
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Resource Management</span>
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Web Dev</span>
+                        </div>
+                        <div class="flex gap-4 z-10">
+                            <a href="https://github.com/lakshmitulasi06/connect-learn-manage" target="_blank" class="text-gray-400 hover:text-white font-medium text-sm flex items-center gap-2"><i class="fa-brands fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="glass-panel project-card rounded-2xl overflow-hidden flex flex-col reveal delay-100">
+                    <div class="p-8 flex-1 flex flex-col relative">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <i class="fa-solid fa-comments text-8xl text-purple-500"></i>
+                        </div>
+                        <h3 class="text-2xl font-display font-bold text-white mb-3 z-10">CollegeChatBot</h3>
+                        <p class="text-gray-400 text-sm mb-6 flex-1 z-10 leading-relaxed">
+                            An intelligent AI-powered chatbot tailored specifically for handling college-related inquiries. It assists students and staff by providing instant, accurate answers and seamless institutional assistance.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6 z-10">
+                            <span class="text-xs px-2 py-1 rounded bg-purple-500/10 text-purple-300 border border-purple-500/20">AI Chatbot</span>
+                            <span class="text-xs px-2 py-1 rounded bg-purple-500/10 text-purple-300 border border-purple-500/20">NLP</span>
+                            <span class="text-xs px-2 py-1 rounded bg-purple-500/10 text-purple-300 border border-purple-500/20">Python</span>
+                        </div>
+                        <div class="flex gap-4 z-10">
+                            <a href="https://github.com/lakshmitulasi06/CollegechatBot" target="_blank" class="text-gray-400 hover:text-white font-medium text-sm flex items-center gap-2"><i class="fa-brands fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 bg-gradient-to-b from-transparent to-black/50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold font-display mb-4">Let's <span class="text-gradient">Connect</span></h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-cyan-500 to-purple-600 mx-auto rounded-full"></div>
+                <p class="text-gray-400 mt-6 text-lg">Actively exploring new opportunities. Feel free to reach out!</p>
+            </div>
+
+            <div class="glass-panel p-8 md:p-10 reveal max-w-2xl mx-auto">
+                <form class="space-y-6" onsubmit="event.preventDefault(); this.innerHTML='<div class=\'text-center py-12 text-cyan-400 font-display font-bold text-2xl\'>Thank you! I will get back to you soon.</div>';">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-medium text-gray-300">Name</label>
+                            <input type="text" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition" placeholder="John Doe" required>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-medium text-gray-300">Email</label>
+                            <input type="email" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-medium text-gray-300">Message</label>
+                        <textarea rows="5" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition resize-none" placeholder="Hello, I'd like to talk about..." required></textarea>
+                    </div>
+                    <button type="submit" class="w-full btn-glow py-4 rounded-lg font-bold tracking-widest uppercase text-sm mt-4">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <div class="flex justify-center gap-8 mt-16 reveal">
+                <a href="https://github.com/lakshmitulasi06" target="_blank" class="text-gray-400 hover:text-cyan-400 transition-colors transform hover:-translate-y-1 text-3xl"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/841a8a2bb" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors transform hover:-translate-y-1 text-3xl"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:arepallilakshmi26@gmail.com" class="text-gray-400 hover:text-cyan-400 transition-colors transform hover:-translate-y-1 text-3xl"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center border-t border-white/5 bg-black/40">
+        <p class="text-gray-500 text-sm">© 2026 Arepalli Lakshmi Tulasi. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const words = ["B.Tech in AI & Data Science","Data Analyst","Prompt Engineer","Full-Stack Developer"];
+        let i = 0;
+        let timer;
+        let isDeleting = false;
+        let text = '';
+        const speed = 100;
+        const delay = 2000;
+
+        function typeWriter() {
+            const currentWord = words[i];
+            
+            if (isDeleting) {
+                text = currentWord.substring(0, text.length - 1);
+            } else {
+                text = currentWord.substring(0, text.length + 1);
+            }
+
+            document.getElementById("typewriter").innerHTML = text;
+
+            let typeSpeed = speed;
+            if (isDeleting) typeSpeed /= 2;
+
+            if (!isDeleting && text === currentWord) {
+                typeSpeed = delay;
+                isDeleting = true;
+            } else if (isDeleting && text === '') {
+                isDeleting = false;
+                i = (i + 1) % words.length;
+                typeSpeed = 500;
+            }
+
+            timer = setTimeout(typeWriter, typeSpeed);
+        }
+
+        function revealElements() {
+            const reveals = document.querySelectorAll('.reveal');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                threshold: 0.15,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            reveals.forEach(reveal => {
+                observer.observe(reveal);
+            });
+        }
+
+        window.onload = function() {
+            typeWriter();
+            revealElements();
+        };
+
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('backdrop-blur-md', 'bg-black/40', 'border-b', 'border-white/5');
+            } else {
+                nav.classList.remove('backdrop-blur-md', 'bg-black/40', 'border-b', 'border-white/5');
+            }
+        });
+    </script>
+>>>>>>> 215c406103b88e1687ac04c3a1c73f3de28aa729
 </body>
 </html>
