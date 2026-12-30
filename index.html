@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arepalli Lakshmi Tulasi — Data Analyst &amp; Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Arepalli Lakshmi Tulasi — Data Analyst, Software Engineer, and Frontend Developer building data pipelines, interactive BI dashboards, and full-stack web applications."
+  />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Separate Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Mesh Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Arepalli Lakshmi Tulasi Home">
+        <span class="brand-mark">LT</span>
+        <span class="brand-text">Lakshmi Tulasi</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" data-nav="about">Approach</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#credentials" data-nav="credentials">Credentials</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch color theme"
+          title="Toggle Light / Dark Theme"
+        >
+          <i data-lucide="moon" class="icon-moon"></i>
+          <i data-lucide="sun" class="icon-sun"></i>
+        </button>
+
+        <a
+          href="https://drive.google.com/uc?export=download&id=1PH-yYFahLwI1byiRrO1nwnd0LBugvJTA"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm nav-resume"
+        >
+          <i data-lucide="download"></i>
+          <span>Resume</span>
+        </a>
+
+        <button
+          class="icon-btn mobile-toggle"
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <i data-lucide="menu" class="icon-menu"></i>
+          <i data-lucide="x" class="icon-close"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Frosted Glass Mobile Drawer -->
+  <div class="mobile-drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#about" class="mobile-link">Approach</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#credentials" class="mobile-link">Credentials</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <div class="mobile-drawer-cta">
+        <a
+          href="https://drive.google.com/uc?export=download&id=1PH-yYFahLwI1byiRrO1nwnd0LBugvJTA"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-full"
+        >
+          <i data-lucide="download"></i>
+          <span>Download Resume PDF</span>
+        </a>
+        <a
+          href="https://drive.google.com/file/d/1PH-yYFahLwI1byiRrO1nwnd0LBugvJTA/view?usp=drive_link"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-glass btn-full"
+        >
+          <i data-lucide="external-link"></i>
+          <span>Preview in Google Drive</span>
+        </a>
+        <button type="button" class="btn btn-ghost btn-full copy-email-btn">
+          <i data-lucide="copy"></i>
+          <span>Copy Email Address</span>
+        </button>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to 2027 Graduate Roles &amp; Internships · Relocation Ready</span>
+          </div>
+
+          <h1 class="hero-title">
+            Turning raw data into clear decisions—and building the
+            <span class="gradient-text">interfaces people actually enjoy using.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Arepalli Lakshmi Tulasi</strong>, a final-year B.Tech student in Artificial
+            Intelligence &amp; Data Science. My core focus is <strong>Data Analytics</strong>—designing
+            clean ETL pipelines, analytical SQL models, and Power BI dashboards—backed by hands-on
+            <strong>Software &amp; Frontend Engineering</strong> in React, Node.js, and Python.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Case Studies</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a
+              href="https://drive.google.com/uc?export=download&id=1PH-yYFahLwI1byiRrO1nwnd0LBugvJTA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass"
+            >
+              <i data-lucide="download"></i>
+              <span>Download Resume</span>
+            </a>
+            <a
+              href="https://drive.google.com/file/d/1PH-yYFahLwI1byiRrO1nwnd0LBugvJTA/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <i data-lucide="file-text"></i>
+              <span>View PDF</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://github.com/lakshmitulasi06"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <i data-lucide="github"></i>
+              <span>github.com/lakshmitulasi06</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/lakshmi-tulasi-841a8a2bb/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <i data-lucide="linkedin"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+            <button type="button" class="social-pill copy-email-btn">
+              <i data-lucide="mail"></i>
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Executive Summary Bento Card -->
+        <div class="hero-bento reveal" style="--delay: 120ms;">
+          <div class="glass-card bento-tile spotlight">
+            <span class="tile-label"> </span>
+            <h2 class="tile-value">Data Analyst</h2>
+            <p class="tile-meta">SQL · Python · ETL · Power BI · Tableau</p>
+          </div>
+
+          <div class="glass-card bento-tile spotlight">
+            <span class="tile-label"> </span>
+            <h2 class="tile-value">SWE &amp; Frontend</h2>
+            <p class="tile-meta">React.js · Node.js · REST APIs · MongoDB</p>
+          </div>
+
+          <div class="glass-card bento-tile spotlight">
+            <span class="tile-label">Academic Standing</span>
+            <h2 class="tile-value">8.75 / 10</h2>
+            <p class="tile-meta">B.Tech AI &amp; Data Science · Class of 2027</p>
+          </div>
+
+          <div class="glass-card bento-tile spotlight">
+            <span class="tile-label">Recognition</span>
+            <h2 class="tile-value">Zonal Finalist</h2>
+            <p class="tile-meta">Logitech Women Who Master · TCS HackQuest</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work Strip -->
+    <section id="about" class="section section-tight">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">How I Work</span>
+          <h2 class="section-title">Bridging analytical depth with clean software delivery</h2>
+        </div>
+
+        <div class="three-col-grid">
+          <article class="glass-card principle-card spotlight reveal" style="--delay: 60ms;">
+            <div class="icon-badge">
+              <i data-lucide="database"></i>
+            </div>
+            <h3>Start with trustworthy data</h3>
+            <p>
+              Before touching a chart or model, I audit schemas, normalize messy CSV/JSON exports,
+              and write readable SQL using CTEs and Window Functions so every metric holds up under scrutiny.
+            </p>
+          </article>
+
+          <article class="glass-card principle-card spotlight reveal" style="--delay: 130ms;">
+            <div class="icon-badge">
+              <i data-lucide="layers"></i>
+            </div>
+            <h3>Build end-to-end, not in silos</h3>
+            <p>
+              Understanding both the database layer and the React frontend lets me move smoothly from
+              raw pipeline logic to real-time dashboards, role-based portals, and API-driven workflows.
+            </p>
+          </article>
+
+          <article class="glass-card principle-card spotlight reveal" style="--delay: 200ms;">
+            <div class="icon-badge">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <h3>Keep outputs clear and explainable</h3>
+            <p>
+              Whether it is a SHAP fraud score, an executive revenue view, or structured LLM feedback,
+              I focus on making complex logic easy for teammates and stakeholders to inspect and act on.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2 class="section-title">Flagship Case Studies &amp; Engineering Builds</h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by role">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+              All Work
+            </button>
+            <button class="filter-btn" type="button" data-filter="data" role="tab" aria-selected="false">
+              Data &amp; AI
+            </button>
+            <button class="filter-btn" type="button" data-filter="software" role="tab" aria-selected="false">
+              Software &amp; Frontend
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Flagship Case Studies -->
+        <div class="projects-grid" id="flagshipGrid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card spotlight reveal" data-category="data">
+            <div class="project-top">
+              <span class="role-badge badge-data">Data Analytics · BI</span>
+              <span class="project-date">Feb 2026</span>
+            </div>
+            <h3 class="project-title">Retail Sales Data Pipeline &amp; Power BI Dashboard</h3>
+            <p class="project-desc">
+              Transformed raw CSV and JSON sales exports into a 4-table normalized MySQL warehouse
+              and built an interactive Power BI dashboard surfacing monthly revenue trends, top
+              product categories, and repeat buyer retention.
+            </p>
+            <ul class="impact-list">
+              <li>Automated Pandas cleaning pipeline across messy multi-format sales logs</li>
+              <li>Normalized MySQL schema: <code>sales</code>, <code>customers</code>, <code>products</code>, <code>dates</code></li>
+              <li>Analytical SQL layer built with Joins, CTEs, and Window Functions</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">ETL</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="retail-bi">
+                <span>Architecture &amp; Case Study</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+              <a
+                href="https://github.com/lakshmitulasi06"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card spotlight reveal" data-category="data" style="--delay: 80ms;">
+            <div class="project-top">
+              <span class="role-badge badge-data">Risk Analytics · ML</span>
+              <span class="project-date">Aug 2026 – Present</span>
+            </div>
+            <h3 class="project-title">Intelligent Financial Fraud Detection &amp; Risk Analysis</h3>
+            <p class="project-desc">
+              Developing a Python risk-scoring service combining supervised classification and
+              anomaly detection to flag suspicious transactions in heavily imbalanced datasets, paired
+              with SHAP explainability inside a frontend analyst review dashboard.
+            </p>
+            <ul class="impact-list">
+              <li>Dual-layer scoring balancing high recall with low false-positive fatigue</li>
+              <li>SHAP feature attribution surfaced cleanly for human risk reviewers</li>
+              <li>Built across a 4-member team with code reviews and architecture trade-offs</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">SHAP</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="fraud-risk">
+                <span>Architecture &amp; Case Study</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+              <a
+                href="https://github.com/lakshmitulasi06"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card spotlight reveal" data-category="data software">
+            <div class="project-top">
+              <span class="role-badge badge-hybrid">Applied AI · Full-Stack</span>
+              <span class="project-date">May 2026 – June 2026</span>
+            </div>
+            <h3 class="project-title">AI InterviewGPT: Mock Interview &amp; Feedback Platform</h3>
+            <p class="project-desc">
+              Full-stack React and Python application that parses uploaded resumes against a target
+              role to generate role-specific technical questions and deliver structured, consistent
+              evaluation on clarity and technical depth.
+            </p>
+            <ul class="impact-list">
+              <li>Resume parsing pipeline dynamically adapts question difficulty by role</li>
+              <li>Resilient OpenAI API integration with retry logic and timeout handling</li>
+              <li>Deterministic prompt rules ensure repeatable rubric-based feedback</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenAI API</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="interview-gpt">
+                <span>Architecture &amp; Case Study</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+              <a
+                href="https://github.com/lakshmitulasi06/InterviewGPT"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                <i data-lucide="github"></i>
+                <span>Source Code</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card spotlight reveal" data-category="software" style="--delay: 80ms;">
+            <div class="project-top">
+              <span class="role-badge badge-software">Full-Stack · Real-Time</span>
+              <span class="project-date">May 2025 – June 2025</span>
+            </div>
+            <h3 class="project-title">AcademiaStream: Campus ERP Management Hub</h3>
+            <p class="project-desc">
+              MERN stack campus portal centralizing student attendance, exam results, and fee records
+              behind role-based authentication, complete with privacy-safe username messaging and a
+              Socket.IO real-time activity feed.
+            </p>
+            <ul class="impact-list">
+              <li>Unified student and faculty dashboards with protected role-based routes</li>
+              <li>Real-time campus announcements and live status sync via Socket.IO</li>
+              <li>Username-based peer and faculty messaging without exposing personal contacts</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Socket.IO</span>
+            </div>
+            <div class="project-footer">
+              <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="academiastream">
+                <span>Architecture &amp; Case Study</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+              <a
+                href="https://github.com/lakshmitulasi06/eduportal"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                <i data-lucide="github"></i>
+                <span>Source Code</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional GitHub Builds -->
+        <div class="sub-block reveal">
+          <div class="sub-block-header">
+            <h3 class="sub-block-title">Additional GitHub Repositories</h3>
+            <a
+              href="https://github.com/lakshmitulasi06"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              <span>View all repositories</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="three-col-grid" id="secondaryGrid">
+            <a
+              href="https://github.com/lakshmitulasi06/connect-learn-manage"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card mini-repo spotlight"
+              data-category="software"
+            >
+              <div class="mini-repo-top">
+                <i data-lucide="folder-git-2"></i>
+                <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+              </div>
+              <h4>connect-learn-manage</h4>
+              <p>Collaborative web workspace organizing study resources, modules, and student workflows in one responsive portal.</p>
+              <span class="mini-stack">Frontend · Web Engineering</span>
+            </a>
+
+            <a
+              href="https://github.com/lakshmitulasi06/PersonalTaskManager"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card mini-repo spotlight"
+              data-category="software"
+            >
+              <div class="mini-repo-top">
+                <i data-lucide="check-square"></i>
+                <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+              </div>
+              <h4>PersonalTaskManager</h4>
+              <p>Clean task management web app with structured priority filtering, state updates, and intuitive daily workflow tracking.</p>
+              <span class="mini-stack">JavaScript · Frontend UI</span>
+            </a>
+
+            <a
+              href="https://github.com/lakshmitulasi06/CollegechatBot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card mini-repo spotlight"
+              data-category="data software"
+            >
+              <div class="mini-repo-top">
+                <i data-lucide="message-square-code"></i>
+                <i data-lucide="arrow-up-right" class="arrow-icon"></i>
+              </div>
+              <h4>CollegechatBot</h4>
+              <p>Interactive campus query assistant designed to answer admissions, academic schedule, and department FAQs quickly.</p>
+              <span class="mini-stack">NLP · Conversational UI</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Matrix -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Technical Stack</span>
+          <h2 class="section-title">Tools I use to analyze data and ship reliable software</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-group spotlight reveal">
+            <div class="skill-group-head">
+              <div class="icon-badge"><i data-lucide="bar-chart-3"></i></div>
+              <div>
+                <h3>Data Analytics &amp; BI</h3>
+                <span class="skill-rank">Primary Track</span>
+              </div>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">SQL (MySQL)</span>
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">NumPy</span>
+              <span class="skill-chip">Data Cleaning</span>
+              <span class="skill-chip">ETL Fundamentals</span>
+              <span class="skill-chip">Joins, CTEs &amp; Window Functions</span>
+              <span class="skill-chip">Power BI</span>
+              <span class="skill-chip">Tableau</span>
+              <span class="skill-chip">Microsoft Excel</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group spotlight reveal" style="--delay: 70ms;">
+            <div class="skill-group-head">
+              <div class="icon-badge"><i data-lucide="layout"></i></div>
+              <div>
+                <h3>Frontend Engineering</h3>
+                <span class="skill-rank">Secondary Track</span>
+              </div>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip">JavaScript (ES6+)</span>
+              <span class="skill-chip">React.js</span>
+              <span class="skill-chip">HTML5</span>
+              <span class="skill-chip">CSS3</span>
+              <span class="skill-chip">Responsive Design</span>
+              <span class="skill-chip">Interactive Dashboards</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group spotlight reveal" style="--delay: 140ms;">
+            <div class="skill-group-head">
+              <div class="icon-badge"><i data-lucide="server"></i></div>
+              <div>
+                <h3>Backend &amp; Databases</h3>
+                <span class="skill-rank">Full-Stack Layer</span>
+              </div>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip">Node.js</span>
+              <span class="skill-chip">Express.js</span>
+              <span class="skill-chip">REST APIs</span>
+              <span class="skill-chip">Socket.IO</span>
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">MongoDB</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group spotlight reveal" style="--delay: 210ms;">
+            <div class="skill-group-head">
+              <div class="icon-badge"><i data-lucide="cpu"></i></div>
+              <div>
+                <h3>AI, ML &amp; Workflow</h3>
+                <span class="skill-rank">Applied Intelligence</span>
+              </div>
+            </div>
+            <div class="chip-wrap">
+              <span class="skill-chip">OpenAI API</span>
+              <span class="skill-chip">Scikit-learn</span>
+              <span class="skill-chip">SHAP (Basic)</span>
+              <span class="skill-chip">Structured Prompting</span>
+              <span class="skill-chip">Git &amp; GitHub</span>
+              <span class="skill-chip">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section">
+      <div class="container two-col-grid">
+        <!-- Experience Column -->
+        <div class="reveal">
+          <div class="section-header compact">
+            <span class="eyebrow">Experience</span>
+            <h2 class="section-title">Industry Internship</h2>
+          </div>
+
+          <article class="glass-card timeline-card spotlight">
+            <div class="timeline-head">
+              <div>
+                <h3>Generative AI &amp; Prompt Engineering Intern</h3>
+                <p class="org-name">Data Valley · Remote</p>
+              </div>
+              <span class="date-pill">May 2026 – June 2026</span>
+            </div>
+
+            <ul class="impact-list">
+              <li>
+                Engineered and tested structured prompts to extract key entities from raw unstructured
+                text, resolving formatting edge cases across varied input schemas.
+              </li>
+              <li>
+                Standardized reusable prompt templates and automated output validation checks to
+                keep downstream responses predictable and clean.
+              </li>
+              <li>
+                Documented edge-case failure modes and presented weekly progress across 8 team
+                technical reviews.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Education Column -->
+        <div class="reveal" style="--delay: 100ms;">
+          <div class="section-header compact">
+            <span class="eyebrow">Education</span>
+            <h2 class="section-title">Academic Foundation</h2>
+          </div>
+
+          <div class="glass-card timeline-card spotlight">
+            <div class="edu-item">
+              <div class="timeline-head">
+                <div>
+                  <h3>B.Tech — Artificial Intelligence &amp; Data Science</h3>
+                  <p class="org-name">Shri Vishnu Engineering College for Women, Bhimavaram</p>
+                </div>
+                <span class="date-pill">2023 – 2027</span>
+              </div>
+              <p class="edu-score">CGPA: <strong>8.75 / 10.0</strong></p>
+            </div>
+
+            <hr class="subtle-divider" />
+
+            <div class="edu-item">
+              <div class="timeline-head">
+                <div>
+                  <h3>Intermediate (Class XII)</h3>
+                  <p class="org-name">Tirumala Mahila Junior Kalasala, Rajahmundry</p>
+                </div>
+                <span class="date-pill">2021 – 2023</span>
+              </div>
+              <p class="edu-score">Score: <strong>936 / 1000 (93.6%)</strong></p>
+            </div>
+
+            <hr class="subtle-divider" />
+
+            <div class="edu-item">
+              <div class="timeline-head">
+                <div>
+                  <h3>Secondary School Certificate (Class X)</h3>
+                  <p class="org-name">Tirumala E.M School, Rajahmundry</p>
+                </div>
+                <span class="date-pill">2020 – 2021</span>
+              </div>
+              <p class="edu-score">Score: <strong>600 / 600 (100%)</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Recognition &amp; Credentials</span>
+          <h2 class="section-title">Hackathons, Competitions &amp; Verified Programs</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="glass-card cred-highlight spotlight reveal">
+            <div class="icon-badge"><i data-lucide="trophy"></i></div>
+            <span class="date-pill">Aug 2026</span>
+            <h3>Regional Zonal Finalist — Logitech x Aspire Women Who Master</h3>
+            <p>
+              Built and pitched a Generative AI career guidance application on AWS PartyRock,
+              advancing to the Regional Zonal Finals in Visakhapatnam.
+            </p>
+          </article>
+
+          <article class="glass-card cred-highlight spotlight reveal" style="--delay: 80ms;">
+            <div class="icon-badge"><i data-lucide="shield-check"></i></div>
+            <span class="date-pill">2026</span>
+            <h3>Technical Competitions &amp; Evaluations</h3>
+            <p>
+              Competed in <strong>TCS HackQuest Season 11 CTF</strong> (Dec 2026), participated in
+              <strong>Amazon ML Summer School</strong> evaluations, and actively solve SQL and
+              algorithmic challenges.
+            </p>
+          </article>
+        </div>
+
+        <div class="certs-grid reveal" style="--delay: 120ms;">
+          <div class="glass-card cert-tile spotlight">
+            <span class="cert-issuer">Tata Group</span>
+            <h4>GenAI Powered Data Analytics Specialization</h4>
+          </div>
+          <div class="glass-card cert-tile spotlight">
+            <span class="cert-issuer">Accenture</span>
+            <h4>Software Engineering Virtual Experience Program</h4>
+          </div>
+          <div class="glass-card cert-tile spotlight">
+            <span class="cert-issuer">Microsoft Learn</span>
+            <h4>Web Development Track — Student Ambassador</h4>
+          </div>
+          <div class="glass-card cert-tile spotlight">
+            <span class="cert-issuer">Naukri Campus</span>
+            <h4>AI Prompt Master Certification</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="glass-card contact-banner spotlight reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">Let’s Connect</span>
+            <h2>Looking for a detail-driven Data Analyst or SWE intern / fresher?</h2>
+            <p>
+              I am based in Rajahmundry, Andhra Pradesh, and ready to relocate anywhere in India
+              for the right engineering or analytics team. Happy to walk through any repository,
+              SQL schema, or dashboard live.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:arepallilakshmitulasi06@gmail.com" class="btn btn-primary">
+              <i data-lucide="send"></i>
+              <span>arepallilakshmitulasi06@gmail.com</span>
+            </a>
+
+            <div class="contact-secondary-row">
+              <button type="button" class="btn btn-glass copy-email-btn">
+                <i data-lucide="copy"></i>
+                <span>Copy Email</span>
+              </button>
+              <a href="tel:+917981153954" class="btn btn-glass">
+                <i data-lucide="phone"></i>
+                <span>+91 7981153954</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/lakshmi-tulasi-841a8a2bb/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass"
+              >
+                <i data-lucide="linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a
+                href="https://github.com/lakshmitulasi06"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass"
+              >
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> Arepalli Lakshmi Tulasi. Designed for clarity and speed.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a
+          href="https://github.com/lakshmitulasi06"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/lakshmi-tulasi-841a8a2bb/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="https://drive.google.com/uc?export=download&id=1PH-yYFahLwI1byiRrO1nwnd0LBugvJTA"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download Resume
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="glass-card modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="role-badge badge-data" id="modalBadge">Case Study</span>
+          <h3 id="modalTitle" class="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modalCloseBtn" aria-label="Close case study">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+
+      <div class="modal-footer">
+        <a href="https://github.com/lakshmitulasi06" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modalRepoLink">
+          <i data-lucide="github"></i>
+          <span>Open Repository</span>
+        </a>
+        <button type="button" class="btn btn-glass btn-sm" id="modalDismissBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i data-lucide="check-circle-2"></i>
+    <span id="toastMessage">Email copied to clipboard</span>
+  </div>
+
+  <!-- Separate JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>
